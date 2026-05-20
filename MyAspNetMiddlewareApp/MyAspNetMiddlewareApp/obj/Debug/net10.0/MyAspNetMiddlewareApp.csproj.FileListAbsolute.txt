@@ -1,0 +1,6 @@
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\MyAspNetMiddlewareApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\MyAspNetMiddlewareApp.AssemblyInfoInputs.cache
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\MyAspNetMiddlewareApp.AssemblyInfo.cs
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\MyAspNetMiddlewareApp.csproj.CoreCompileInputs.cache
+C:\Workspace\cSharProjects\MyAspNetMiddlewareApp\MyAspNetMiddlewareApp\obj\Debug\net10.0\MyAspNetMiddlewareApp.MvcApplicationPartsAssemblyInfo.cache
